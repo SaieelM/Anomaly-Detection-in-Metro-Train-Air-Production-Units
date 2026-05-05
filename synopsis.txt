@@ -1,0 +1,46 @@
+                              PROJECT SYNOPSIS
+
+
+TITLE
+
+Anomaly Detection in Metro Train Air Production Units:
+A Comparative Analysis of Machine Learning Classifiers
+
+
+GROUP MEMBERS
+
+    1. Saieel Malvankar  - 25P0320036
+    2. Abrar Shaikh      - 25P0320004
+
+
+PROBLEM STATEMENT
+
+Metro train systems depend on Air Production Units (APUs) to power critical
+subsystems, including brakes and doors. Current reactive maintenance strategies
+-- repairing only after a breakdown -- lead to unplanned downtime, safety
+hazards, and high costs. The MetroPT3 dataset captures 1.5 million
+multivariable sensor readings (pressure, temperature, digital states) from an
+operational APU over seven months. The critical failure indicator, the Low
+Pressure Switch (LPS), activates in only 0.34% of observations. The primary
+challenge is accurately detecting these extremely rare anomalous events within
+high-volume, severely imbalanced data, a scenario where traditional accuracy
+metrics are misleading, and standard classifiers fail by completely ignoring the
+minority class.
+
+
+OBJECTIVES
+
+The overarching objective of this project is to develop a robust anomaly
+detection system for the MetroPT3 dataset by first preprocessing the raw
+multivariable sensor data -- removing non-predictive identifiers and encoding
+features for machine learning compatibility. To resolve the severe class
+imbalance caused by the rare 0.34% anomaly rate, the Synthetic Minority
+Over-sampling Technique (SMOTE) will be applied strictly to the training subset
+to prevent data leakage. Utilizing this balanced data, the project will train
+and benchmark four distinct classification models: Logistic Regression, Decision
+Tree, Random Forest, and XGBoost. These models will be rigorously evaluated
+using imbalance-aware metrics, specifically prioritizing Recall and F1-Score
+over standard accuracy to ensure maximum sensitivity to true anomalies. Finally,
+a feature importance analysis will be conducted to rank the most significant
+sensor variables, yielding actionable insights into which specific APU
+components are the strongest indicators of a system failure.
